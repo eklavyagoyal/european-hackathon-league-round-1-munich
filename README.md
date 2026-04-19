@@ -1,7 +1,8 @@
 # Team Oasis — Deforestation Detection Pipeline
 
 **osapiens Makeathon Challenge 2026**  
-**Final Ranking: 4th Place — 53.46% Union IoU**
+**Final Ranking: 4th Place — 53.46% Union IoU**  
+**[Live Demo →](https://oasis-9jvzds2h8-luis-projects-788c0ae4.vercel.app)**
 
 ---
 
